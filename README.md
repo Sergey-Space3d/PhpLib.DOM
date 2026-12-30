@@ -1,0 +1,1 @@
+A PHP library for generating and managing server-side HTML elements, pages, forms, tables, menus, links, styles, scripts, and form controls. It provides nested element composition, attributes, AJAX helpers, input validation, buffering, and JavaScript integration for interactive web interfaces.
